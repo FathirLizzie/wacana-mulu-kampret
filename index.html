@@ -1,0 +1,451 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <title>WACANA MULU KAMPRET</title>
+
+    <!-- Google Font -->
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@500;700&display=swap" rel="stylesheet">
+
+    <style>
+body {
+    margin: 0;
+    padding: 0;
+    font-family: 'Montserrat', sans-serif;
+    color: #222;
+
+    background:
+        repeating-linear-gradient(
+            135deg,
+            rgba(255, 236, 210, 0.6),
+            rgba(255, 236, 210, 0.6) 40px,
+            rgba(252, 182, 159, 0.6) 40px,
+            rgba(252, 182, 159, 0.6) 80px
+        );
+}
+
+body::before {
+    content: "";
+    position: fixed;
+    inset: 0;
+    background-image:
+        radial-gradient(#ffeaa7 3px, transparent 4px),
+        radial-gradient(#fd79a8 3px, transparent 4px),
+        radial-gradient(#ff7675 3px, transparent 4px);
+    background-size: 180px 180px, 220px 220px, 260px 260px;
+    background-position: 0 0, 60px 40px, 120px 80px;
+    pointer-events: none;
+    z-index: 0;
+}
+.header,
+.container,
+.gallery {
+    position: relative;
+    z-index: 1;
+}
+.container,
+.gallery {
+    background: rgba(255,255,255,0.9);
+    border-radius: 30px;
+    box-shadow: 0 20px 40px rgba(0,0,0,0.12);
+}
+
+
+        /* ===== HEADER ===== */
+        @import url('https://fonts.googleapis.com/css2?family=Poppins:wght@700;900&family=Luckiest+Guy&display=swap');
+
+        .header {
+            padding: 50px 20px;
+            text-align: center;
+            /* background: linear-gradient(135deg, #ffecd2, #fcb69f); */
+            border-bottom: 4px solid #ff7675;
+            background: transparent;
+            position: relative;
+        }
+
+        .header h1 {
+            margin: 0;
+            font-family: 'Luckiest Guy', cursive;
+            font-size: 52px;
+            letter-spacing: 3px;
+            color: #2d3436;
+            text-shadow: 3px 3px 0 #fff, 6px 6px 0 #fd79a8;
+            animation: pop 1s ease;
+        }
+
+        .header h1 span {
+            color: #e17055;
+            background: #ffeaa7;
+            padding: 6px 14px;
+            border-radius: 12px;
+            margin-left: 8px;
+            display: inline-block;
+            transform: rotate(-3deg);
+            box-shadow: 3px 3px 0 #d63031;
+        }
+
+        .tagline {
+            margin-top: 12px;
+            font-family: 'Poppins', sans-serif;
+            font-size: 16px;
+            color: #636e72;
+        }
+
+        /* Animasi */
+        @keyframes pop {
+            0% {
+                transform: scale(0.5);
+                opacity: 0;
+            }
+            80% {
+                transform: scale(1.1);
+            }
+            100% {
+                transform: scale(1);
+                opacity: 1;
+            }
+        }
+        .page-wrap {
+    background:
+        repeating-linear-gradient(
+            135deg,
+            rgba(255,236,210,0.6),
+            rgba(255,236,210,0.6) 40px,
+            rgba(252,182,159,0.6) 40px,
+            rgba(252,182,159,0.6) 80px
+        );
+}
+
+
+        /* ===== CONTAINER ===== */
+        .container {
+            padding: 40px;
+            display: grid;
+            grid-template-columns: repeat(5, 1fr);
+            gap: 20px;
+            background: transparent;
+        }
+
+        /* ===== CARD ===== */
+        .card {
+            background: #ffffff;
+            border-radius: 12px;
+            overflow: hidden;
+            box-shadow: 0 6px 14px rgba(0,0,0,0.08);
+            transition: all 0.3s ease;
+            cursor: pointer;
+            display: flex;
+            flex-direction: column;
+            border: 5px solid #ff7675;
+        }
+
+        .card:hover {
+            transform: translateY(-8px);
+            box-shadow: 0 14px 28px rgba(0,0,0,0.15);
+        }
+
+        .card-img {
+            height: 200px;
+            aspect-ratio: 1/1;
+            overflow: hidden;
+            flex-shrink: 0;
+        }
+
+        .card-img img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transition: transform 0.4s ease;
+        }
+
+        .card:hover img {
+            transform: scale(1.1);
+        }
+
+        .card-body {
+            padding: 15px;
+            display: flex;
+            flex-direction: column;
+            height: 100%;
+            flex-grow: 1;
+        }
+
+        .card-body h3 {
+            margin: 0;
+            font-size: 16px;
+            font-weight: 700;
+        }
+
+        .role {
+            font-size: 12px;
+            margin: 6px 0;
+            color: #c0392b;
+            font-weight: 600;
+        }
+
+        .desc {
+            font-size: 13px;
+            line-height: 1.5;
+            color: #555;
+            max-height: 0;
+            opacity: 0;
+            overflow: hidden;
+            transition: all 0.3s ease;
+        }
+
+        .card:hover .desc {
+            max-height: 80px;
+            opacity: 1;
+            margin-top: 8px;
+        }
+
+        /* ===== RESPONSIVE ===== */
+        @media (max-width: 1200px) {
+            .container {
+                grid-template-columns: repeat(3, 1fr);
+            }
+        }
+
+        @media (max-width: 768px) {
+            .container {
+                grid-template-columns: repeat(2, 1fr);
+                padding: 20px;
+            }
+        }
+
+        @media (max-width: 480px) {
+            .container {
+                grid-template-columns: 1fr;
+            }
+        }
+
+            .detail-link {
+            display: inline-block;
+            margin-top: auto;
+            font-size: 12px;
+            font-weight: 600;
+            color: #333;
+            text-decoration: none;
+            border-bottom: 1px solid transparent;
+            transition: all 0.3s ease;
+        }
+
+        .detail-link:hover {
+            color: #c0392b;
+            border-bottom: 1px solid #c0392b;
+        }
+
+        /* QUOTE */
+                .quote {
+            margin: 80px auto;
+            padding: 40px;
+            max-width: 900px;
+            text-align: center;
+            font-family: 'Luckiest Guy', cursive;
+            font-size: 28px;
+            color: #2d3436;
+            background: #fff;
+            border-radius: 25px;
+            box-shadow: 0 15px 30px rgba(0,0,0,0.12);
+        }
+
+        /* FOTO GALERY */
+            .gallery {
+            padding: 60px 20px;
+            padding-top: 80px;
+            /* background: linear-gradient(135deg, #fdfbfb, #ebedee); */
+            text-align: center;
+            background: transparent;
+        }
+
+        .gallery h2 {
+            font-family: 'Luckiest Guy', cursive;
+            font-size: 38px;
+            color: #2d3436;
+            margin-bottom: 10px;
+            text-shadow: 3px 3px 0 #ffeaa7;
+        }
+
+        .gallery-desc {
+            font-family: 'Poppins', sans-serif;
+            color: #000000;
+            margin-bottom: 35px;
+        }
+
+        .gallery-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+            gap: 25px;
+            max-width: 1000px;
+            margin: auto;
+        }
+
+        .gallery-item {
+            background: #ff7675;
+            padding: 10px;
+            border-radius: 18px;
+            box-shadow: 0 10px 20px rgba(0,0,0,0.15);
+            transform: rotate(-1deg);
+            transition: all 0.35s ease;
+        }
+
+        .gallery-item:nth-child(even) {
+            transform: rotate(2deg);
+        }
+
+        .gallery-item img {
+            width: 100%;
+            height: 200px;
+            object-fit: cover;
+            border-radius: 14px;
+        }
+
+        .gallery-item:hover {
+            transform: scale(1.08) rotate(0deg);
+            box-shadow: 0 18px 35px rgba(0,0,0,0.25);
+        }
+
+
+    </style>
+</head>
+<body>
+
+        <div class="header">
+            <h1>
+                WACANA MULU <span>KAMPRET</span>
+            </h1>
+        </div>
+
+        <div class="page-wrap">
+    <!-- CARD SECTION -->
+    <div class="container">
+
+        <div class="card">
+            <div class="card-img"><img src="img/reyy.jpeg"></div>
+            <div class="card-body">
+                <h3>MUHAMMAD RAYRIFAT NUGROHO</h3>
+                <div class="role">Spesialis Galau</div>
+                <p class="desc">sindrom tiktok</p>
+                <a href="ray.html" class="detail-link">Cek selengkapnya →</a>
+            </div>
+        </div>
+
+        <div class="card">
+            <div class="card-img"><img src="img/an.jpeg"></div>
+            <div class="card-body">
+                <h3>REYHAN NALBADIAN</h3>
+                <div class="role">Spesialis Vapor</div>
+                <p class="desc">Kemana aja ayo</p>
+                <a href="reyhan.html" class="detail-link">Cek selengkapnya →</a>
+            </div>
+        </div>
+
+        <div class="card">
+            <div class="card-img"><img src="img/tin.jpeg"></div>
+            <div class="card-body">
+                <h3>CHRIST MARTIN SAMUEL</h3>
+                <div class="role">Spesialis Ngolah</div>
+                <p class="desc">dimana ada nongkrong, gua bawa marlong</p>
+                <a href="tin.html" class="detail-link">Cek selengkapnya →</a>
+            </div>
+        </div>
+
+        <div class="card">
+            <div class="card-img"><img src="img/tir.jpeg"></div>
+            <div class="card-body">
+                <h3>FATHIR NUR AL BANI</h3>
+                <div class="role">Spesialis Akuntansuy</div>
+                <p class="desc">Kemana aja ayo gua mah</p>
+                <a href="tir.html" class="detail-link">Cek selengkapnya →</a>
+            </div>
+        </div>
+
+        <div class="card">
+            <div class="card-img"><img src="img/bagas.jpeg"></div>
+            <div class="card-body">
+                <h3>MUHAMAD BAGAS RAMADHAN</h3>
+                <div class="role">Spesialis Longrun</div>
+                <p class="desc">P adu Pace / interval</p>
+                <a href="bagas.html" class="detail-link">Cek selengkapnya →</a>
+            </div>
+        </div>
+
+        <div class="card">
+            <div class="card-img"><img src="img/lisuy.jpeg"></div>
+            <div class="card-body">
+                <h3>DHIA ALLYSA SYARAFANA</h3>
+                <div class="role">Spesialis Brainware</div>
+                <p class="desc">dimana ada dunia sedang kacau, ada aku didalamnya</p>
+                <a href="lisuy.html" class="detail-link">Cek selengkapnya →</a>
+            </div>
+        </div>
+
+        <div class="card">
+            <div class="card-img"><img src="img/jul.jpeg"></div>
+            <div class="card-body">
+                <h3>ZULFA RIHHADATUL AISY</h3>
+                <div class="role">Spesialis Software</div>
+                <p class="desc">dimana ada dunia sedang kacau, ada aku didalamnya.</p>
+                <a href="ijul.html" class="detail-link">Cek selengkapnya →</a>
+            </div>
+        </div>
+
+        <div class="card">
+            <div class="card-img"><img src="img/tung.jpeg"></div>
+            <div class="card-body">
+                <h3>YASHIVA MAURA CALISTA ILLIANA</h3>
+                <div class="role">Spesialis Bergaul</div>
+                <p class="desc">2 MODE: Tangsel n Depok</p>
+                <a href="Mawra.html" class="detail-link">Cek selengkapnya →</a>
+            </div>
+        </div>
+
+        <div class="card">
+            <div class="card-img"><img src="img/bob.jpeg"></div>
+            <div class="card-body">
+                <h3>SITI SYARIFAH</h3>
+                <div class="role">Spesialis Mateko</div>
+                <p class="desc">Poni gua jingkrak njir</p>
+                <a href="bob.html" class="detail-link">Cek selengkapnya →</a>
+            </div>
+        </div>
+
+        <div class="card">
+            <div class="card-img"><img src="img/yaya.jpeg"></div>
+            <div class="card-body">
+                <h3>SHASKYA AULIA RAHMAN</h3>
+                <div class="role">Spesialis Hardware</div>
+                <p class="desc">dimana ada dunia sedang kacau, ada aku didalamnya</p>
+                <a href="yaya.html" class="detail-link">Cek selengkapnya →</a>
+            </div>
+        </div>
+
+    </div>
+
+    <section class="quote">
+    <p>“Kemana aja asal jangan ngaret”</p>
+    </section>
+
+
+        <section class="gallery">
+        <h2>KEMANA AJA ASAL JELAS 😆📸</h2>
+        <p class="gallery-desc">Bukti kalau kita pernah waras (sedikit)</p>
+
+        <div class="gallery-grid">
+            <div class="gallery-item">
+                <img src="/img/rame.jpeg" alt="Kenangan 1">
+            </div>
+            <div class="gallery-item">
+                <img src="/img/rameee.jpeg" alt="Kenangan 2">
+            </div>
+            <div class="gallery-item">
+                <img src="/img/rameeeee.jpeg" alt="Kenangan 3">
+            </div>
+            <div class="gallery-item">
+                <img src="/img/rameeee.jpeg" alt="Kenangan 4">
+            </div>
+        </div>
+    </section>
+</div>
+</body>
+</html>
